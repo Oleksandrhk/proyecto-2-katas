@@ -8,7 +8,7 @@ function removeDuplicates(list) {
 
     for(let i = 0; i < list.length; i++) {
         if(resultado.includes(list[i]) === false) {
-            resultadopush(list[i]);
+            resultado.push(list[i]);
         }
     }
     return resultado;

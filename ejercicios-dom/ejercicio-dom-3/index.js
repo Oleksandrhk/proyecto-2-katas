@@ -28,7 +28,7 @@ printHereDiv.appendChild(ulCars);
 
 //1.4 Crea dinamicamente en el html una serie de divs que contenga un elemento
 //h4 para el titulo y otro elemento img para la imagen.
-const countries = [
+const countriesData = [
 	{title: 'Random title', imgUrl: 'https://picsum.photos/300/200?random=1'},
 	{title: 'Random title', imgUrl: 'https://picsum.photos/300/200?random=2'},
 	{title: 'Random title', imgUrl: 'https://picsum.photos/300/200?random=3'},
